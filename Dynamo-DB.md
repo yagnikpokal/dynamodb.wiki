@@ -56,6 +56,7 @@ Disadvantage
 Cache in dynamoDB
 - Can use service like DAX which is dynamodb accelerator for caching data.
 
+<img width="894" alt="image" src="https://github.com/yagnikpokal/dynamodb/assets/29862439/fbfefff9-a466-40b4-a4a4-f15c66b0829f">
 
     
 
