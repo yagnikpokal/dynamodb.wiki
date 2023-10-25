@@ -10,10 +10,13 @@
 - Usage based payent model
 
 ## Terminology in dynamoDB
-Table        = Table.
-Item         = Raw.
-Index
-Attributes
+Table       = Table
+
+Item        = Raw
+
+Index.      = Index
+
+Attributes  = Column
 
 ## Primary key
 - Partition key (Hash key): Unique identity(If you dont have a sort key) within the table
@@ -25,6 +28,8 @@ Attributes
 Sorting: By using the sort key, you can sort the items in a table based on the values of the sort key attribute. This allows you to retrieve items in a specific order, making it helpful for certain use cases like time-based data (e.g., sorting items by timestamp) or hierarchical data (e.g., representing organizational structure).
 
 Range Queries: You can query a DynamoDB table to retrieve a range of items within the same partition key. This is done by specifying a specific partition key and a range of sort key values. DynamoDB can efficiently retrieve these items without the need to scan the entire table.
+Can perform sorting operations like
+Equal to, Greater, less than, between, begin etc
 
 ## Attributes
 - Are like kind of the data similar to string, json, list, bool etc
@@ -46,8 +51,10 @@ Range Queries: You can query a DynamoDB table to retrieve a range of items withi
 <img width="302" alt="image" src="https://github.com/yagnikpokal/dynamodb/assets/29862439/1f03f825-1b22-4bd9-a799-8529c348d1e0">
 
 Disadvantage
-- Region specific table At a certain level we can use globle table too
-- 
+- Region specific table At a certain level we can use globle table tool
+
+Cache in dynamoDB
+- Can use service like DAX which is dynamodb accelerator for caching data.
 
 
     
