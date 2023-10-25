@@ -6,7 +6,7 @@
 - High availibility and durability
 - Can access it through the api or ORM's
 - Can authorise using the IAM
-- Can easily integrate with the other AWS services
+- Can easily integrate with the other AWS services (Can export to s3, kinesis and stream)
 - Usage based payent model
 
 ## Terminology in dynamoDB
